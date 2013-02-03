@@ -1,12 +1,12 @@
 # Terraling Wiki
 In this wiki we're going to explain all the features included in the Terraling project.
 
-Explorer features:
-* [[Group exploring]]
-* [[Language exploring]]
-* [[Property exploring]]
+## Explorer features:
+* [[Groups]]
+* [[Languages]]
+* [[Properties]]
 
-Search features:
+## Search features:
 * [[Regular Search]]
 * [[Compare Search]]
 * [[Cross Search]]
