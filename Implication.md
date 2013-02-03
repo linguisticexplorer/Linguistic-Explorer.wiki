@@ -6,7 +6,7 @@ Which language that has some property-value - *antecedent side* - also has anoth
 
 ## Explanation:
 
-If you want to search for some relationship between the presence of a property-value with another property-value the Implication search might be the right search to do.
+If you want to search for some relationship of a property-value with another property-value the Implication search might be the right search to do.
 
 ## Example:
 Whichever language has no Subject Verb ( *No* value) word order also has Adjective Degree ( *Yes* value)?
