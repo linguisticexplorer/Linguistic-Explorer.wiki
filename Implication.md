@@ -6,10 +6,10 @@ Which language that has some property-value - *antecedent side* - also has anoth
 
 ## Explanation:
 
-If you want to search for some relationship between the presence of a property-value with another property-value the Implication search may be the right search to do.
+If you want to search for some relationship between the presence of a property-value with another property-value the Implication search might be the right search to do.
 
 ## Example:
-Whichever language has Subject Verb (*Yes* value) word order also has no Adjective Degree (*No* value)?
+Whichever language has no Subject Verb (*No* value) word order also has Adjective Degree (*Yes* value)?
 
 Think to a dataset like the following:
 <table>
@@ -34,15 +34,73 @@ Think to a dataset like the following:
         <td>Yes</td>
         <td>-</td>
     </tr>
+</table>
+
+In the dataset above two languages has the combination **Subject Verb:Yes** ==> **Adjective Degree:No**: English and French.
+
+## In general
+You may want to ask something like: 
+*Can I see all possible implications in the dataset (or a part of it)?*
+
+Of course the *Implication* search can do this, and for the following dataset:
+<table>
     <tr>
-        <td>Adjective Verb</td>
-        <td>Yes</td>
+        <th>Property Name</th>
+        <th>Italian</th>
+        <th>English</th>
+        <th>French</th>
+        <th>German</th>
+    </tr>
+    <tr>
+        <td>Subject Verb</td>
         <td>Yes</td>
         <td>No</td>
         <td>No</td>
+        <td>Yes</td>
+    </tr>
+    <tr>
+        <td>Adjective Degree</td>
+        <td>No</td>
+        <td>Yes</td>
+        <td>Yes</td>
+        <td>-</td>
     </tr>
 </table>
 
-In the dataset above only Italian has the combination of **Subject Verb:Yes** >> **Adjective Degree:No**
+The result it's this:
+<table>
+    <tr>
+        <th>Property Antecedent : Value</th>
+        <th>Property Consequent : Value</th>
+        <th>Number of Languages</th>
+        <th>Languages</th>
+    </tr>
+    <tr>
+        <td>Subject Verb : No</td>
+        <td>Adjective Degree : Yes</td>
+        <td>2</td>
+        <td>French, English</td>
+    </tr>
+    <tr>
+        <td>Adjective Degree : Yes</td>
+        <td>Subject Verb : No</td>
+        <td>2</td>
+        <td>French, English</td>
+    </tr>
+    <tr>
+        <td>Adjective Degree : No</td>
+        <td>Subject Verb : Yes</td>
+        <td>1</td>
+        <td>Italian</td>
+    </tr>
+</table>
+
+As you can see in the result of the *Implication*, the first two rows describe the same property-values combination but with *antecedent* and *consequent* switched.
+The third row instead shows an *Implication* results that works only on one way.
+
+## Scoping the search
+The *Implication* search performed above, on the entire dataset, can be done in Terraling just selecting the [[Both Implication]] option.
+If you're interested to scope instead only on one side of the search, have a look to the [[Antecedent Implication]] or the [[Consequent Implication]] pages.
+As last option, you can find all the possible combinations that work on both ways, like the first two rows of the result above, using the [[Double Both Implication]].
 
 N.B. The property values in the dataset are set only for the purpose of the explanation so they do not correspond necessary to the ones in Terraling.
