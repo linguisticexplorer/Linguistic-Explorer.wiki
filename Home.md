@@ -2,9 +2,9 @@
 In this wiki we're going to explain all the features included in the Terraling project.
 
 Explorer features:
-* [[Group stats]]
-* [[Language stats]]
-* [[Property stats]]
+* [[Group exploring]]
+* [[Language exploring]]
+* [[Property exploring]]
 
 Search features:
 * [[Regular Search]]
