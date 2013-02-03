@@ -8,6 +8,7 @@ That's an hard question... but let me try to explain:
 * for each property you have a specific value set (or not set)
 The regular search let you search - like a filter - the dataset in the group driven by Language / Property / Property-Value Constraints.
 You can also decide to hide some fields and scope your search to specific ones: like *Show me only property with values*.
+
 To do this use the **Fields filter** on the **Display** box on top of the page:
 [[http://s17.postimage.org/9hyu9rp27/Screen_Shot_2013_02_03_at_2_43_17_PM.png]]
 
