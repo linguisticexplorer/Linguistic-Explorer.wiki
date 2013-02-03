@@ -9,7 +9,7 @@ Which language that has some property-value - *antecedent side* - also has anoth
 If you want to search for some relationship between the presence of a property-value with another property-value the Implication search might be the right search to do.
 
 ## Example:
-Whichever language has no Subject Verb (*No* value) word order also has Adjective Degree (*Yes* value)?
+Whichever language has no Subject Verb ( *No* value) word order also has Adjective Degree ( *Yes* value)?
 
 Think to a dataset like the following:
 <table>
@@ -36,7 +36,9 @@ Think to a dataset like the following:
     </tr>
 </table>
 
-In the dataset above two languages has the combination **Subject Verb:Yes** ==> **Adjective Degree:No**: English and French.
+In the dataset above two languages has the combination
+```Subject Verb:Yes ==> Adjective Degree:No```
+The resulting languages are: English and French.
 
 ## In general
 You may want to ask something like: 
