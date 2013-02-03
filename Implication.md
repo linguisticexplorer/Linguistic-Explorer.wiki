@@ -15,10 +15,10 @@ Think to a dataset like the following:
 <table>
     <tr>
         <th>Property Name</th>
-        <th>Italian</th>
-        <th>English</th>
+        <th>Faroese</th>
+        <th>Fijian</th>
         <th>French</th>
-        <th>German</th>
+        <th>Finnish</th>
     </tr>
     <tr>
         <td>Subject Verb</td>
@@ -40,7 +40,7 @@ In the dataset above two languages has the combination
 ```
 Subject Verb:No ==> Adjective Degree:Yes
 ```
-The resulting languages are: English and French.
+The resulting languages are: Fijian and French.
 
 But, in general, you might want to ask something like:
 ### Can I see all possible implications in the dataset (or a part of it)?
@@ -49,10 +49,10 @@ Of course the *Implication* search can do this, and for the following dataset:
 <table>
     <tr>
         <th>Property Name</th>
-        <th>Italian</th>
-        <th>English</th>
+        <th>Faroese</th>
+        <th>Fijian</th>
         <th>French</th>
-        <th>German</th>
+        <th>Finnish</th>
     </tr>
     <tr>
         <td>Subject Verb</td>
@@ -82,19 +82,19 @@ The result it's this:
         <td>Subject Verb : No</td>
         <td>Adjective Degree : Yes</td>
         <td>2</td>
-        <td>French, English</td>
+        <td>French, Fijian</td>
     </tr>
     <tr>
         <td>Adjective Degree : Yes</td>
         <td>Subject Verb : No</td>
         <td>2</td>
-        <td>French, English</td>
+        <td>French, Fijian</td>
     </tr>
     <tr>
         <td>Adjective Degree : No</td>
         <td>Subject Verb : Yes</td>
         <td>1</td>
-        <td>Italian</td>
+        <td>Faroese</td>
     </tr>
 </table>
 
