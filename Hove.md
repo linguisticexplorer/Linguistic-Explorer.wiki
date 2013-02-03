@@ -1,3 +1,4 @@
+# Terraling Wiki
 In this wiki we're going to explain all the features included in the Terraling project.
 
 Search features:
