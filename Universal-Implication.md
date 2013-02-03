@@ -1,6 +1,6 @@
-# Implication
+# Universal Implication overview
 
-## Which question does the *Implication* search answer to?
+## Which question does the *Universal Implication* search answer to?
 
 Which language that has some property-value - *antecedent side* - also has another property-value - *consequent side*?
 
@@ -45,7 +45,7 @@ The resulting languages are: Fijian and French.
 But, in general, you might want to ask something like:
 ### Can I see all possible implications in the dataset (or a part of it)?
 
-Of course the *Implication* search can do this, and for the following dataset:
+Of course the *Universal Implication* search can do this, and for the following dataset:
 <table>
     <tr>
         <th>Property Name</th>
@@ -98,12 +98,14 @@ The result it's this:
     </tr>
 </table>
 
-As you can see in the result of the *Implication*, the first two rows describe the same property-values combination but with *antecedent* and *consequent* switched.
-The third row instead shows an *Implication* results that works only in one way.
+As you can see in the result of the *Universal Implication*, the first two rows describe the same property-values combination but with *antecedent* and *consequent* switched.
+The third row instead shows an *Universal Implication* results that works only in one way.
 
 ## Scoping the search
-The *Implication* search performed above, on the entire dataset, can be done in Terraling just selecting the [[Both Implication]] option.
+The *Universal Implication* search performed above, on the entire dataset, can be done in Terraling just selecting the [[Both Implication]] option.
 If you're interested to scope instead only on one side of the search, have a look to the [[Antecedent Implication]] or the [[Consequent Implication]] pages.
 As last option, you can find all the possible combinations that work on both ways, like the first two rows of the result above, using the [[Double Both Implication]].
+### Note!
+Both [[Antecedent Implication]] and [[Consequent Implication]] will have the same result of the [[Both Implication]] if no constraints are set.
 
 N.B. The property values in the dataset are set only for the purpose of the explanation so they do not correspond necessary to the ones in Terraling.
