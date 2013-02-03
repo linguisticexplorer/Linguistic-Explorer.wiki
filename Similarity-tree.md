@@ -38,3 +38,6 @@ Each Constraint box is independent from the next one: selecting only *Property* 
 ## Limits
 There is a maximum number of languages that can be compared: this limit is of **6** languages per time.
 There are limits also on the size of searchable entries: in case your search will overpass the number of allowed by the search engine - usually on very huge datasets/groups - you will be redirected again to the Search Page with a notification on top page asking to add some constraint to the search.
+### Image download
+Due to some technological limits, only the *regular* **Similarity Tree** can be downloaded as a PNG image, just click on the floating red button on the right of the page to get the PNG image.
+The **Radial Tree** is in the SVG format and to capture the image we suggest to get a screenshot of the page/screen.
