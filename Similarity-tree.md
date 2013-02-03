@@ -17,7 +17,7 @@ CONSTRAINTS:
 * Only Languages: **Adyghe**, **=Hoan**, **Acehnese** and **Afrikaans**.
 
 The result will be the following:
-[[http://s7.postimage.org/ijqlxxvcr/similarity_tree_example.png]]
+[[http://s7.postimage.org/7m6wq7f23/similarity_tree_example.png]]
 
 ## Can I add some Properties constraints to the search?
 Of course you can, just add the properties from the *Property* box:
