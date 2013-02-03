@@ -99,7 +99,7 @@ The result it's this:
 </table>
 
 As you can see in the result of the *Implication*, the first two rows describe the same property-values combination but with *antecedent* and *consequent* switched.
-The third row instead shows an *Implication* results that works only on one way.
+The third row instead shows an *Implication* results that works only in one way.
 
 ## Scoping the search
 The *Implication* search performed above, on the entire dataset, can be done in Terraling just selecting the [[Both Implication]] option.
