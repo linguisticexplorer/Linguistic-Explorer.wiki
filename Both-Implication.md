@@ -3,7 +3,7 @@
 The modifier Both means that the search is performed only to those property-values set as Constraints on *both* sides - so both *antecedent* and *consequent*.
 
 ### I see, but what does it mean the *Implication* search?
-We have a dedicated page for this: [[Implication]]!
+We have a dedicated page for this: [[Universal Implication]]!
 
 ## Explanation:
 
