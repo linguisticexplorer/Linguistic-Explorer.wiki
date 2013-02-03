@@ -6,6 +6,9 @@ Looking at several - up to **6** - languages, which property-values are in commo
 Now we add some Language Contraints selecting from the Languages box **Fijian** and **French**.
 [[http://s9.postimage.org/aa6yvzmrz/Screen_Shot_2013_02_03_at_12_07_26_PM.png]]
 
+Select the **Compare** radio button from the *Language* box and click **Search**
+[[http://s7.postimage.org/orrq323nf/Screen_Shot_2013_02_03_at_3_15_48_PM.png]]
+
 CONSTRAINTS:
 * Only Languages: *Fijian*, *French*.
 
@@ -63,9 +66,9 @@ The result will be the following:
         <th>French</th>
     </tr>
     <tr>
-        <th>Verb Object</th>
-        <th>No</th>
-        <th>Yes</th>
+        <td>Verb Object</td>
+        <td>No</td>
+        <td>Yes</td>
     </tr>
 </table>
 
