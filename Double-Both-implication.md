@@ -7,7 +7,7 @@ We have a dedicated page for this: [[Universal Implication]]!
 
 ## Explanation:
 
-If you want to search for a property-value related another property-value - so when you have P1:V1 you also have P2:V2 and it works also the other way - the *Double Both Implication* search might be the right search to do, and it let you select which constraint you want to have in the search, as Properties and/or Languages.
+If you want to search for a property-value related another property-value - so when you have `Property1:Value` you also have `Property2:Value` and it works also the other way - the *Double Both Implication* search might be the right search to do, and it let you select which constraint you want to have in the search, as Properties and/or Languages.
 
 ## Example:
 Whichever language has no Subject Verb ( *No* value) word order also has Verb Object ( *Yes* value)?
