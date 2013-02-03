@@ -1,9 +1,9 @@
 # What is the GeoMapping feature?
 This feature let you show on a map your results, from any of the following searches:
-* (Regular Search)
-* (Compare Search)
-* (Cross Search)
-* (Universal Implication Search)
+* [Regular Search] (https://github.com/linguisticexplorer/Linguistic-Explorer/wiki/For-regular-and-compare-results)
+* [Compare Search] (https://github.com/linguisticexplorer/Linguistic-Explorer/wiki/For-regular-and-compare-results)
+* [Cross Search] (https://github.com/linguisticexplorer/Linguistic-Explorer/wiki/For-cross-and-universal-implication-results)
+* [Universal Implication Search] (https://github.com/linguisticexplorer/Linguistic-Explorer/wiki/For-cross-and-universal-implication-results)
 
 On each result page you will have a toolbar like the following to map your result
 [[http://s8.postimage.org/3wnjdgqad/Screen_Shot_2013_02_03_at_4_01_01_PM.png]]
