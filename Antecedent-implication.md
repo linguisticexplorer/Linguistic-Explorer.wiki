@@ -1,6 +1,6 @@
 ## Which question does the *Antecedent Implication* search answer to?
 
-The modifier Antecedent means that the search is performed only to those property-values set as Constraints on the *antecedent* side and using the entire dataset for the *consequent* side.
+The modifier Antecedent means that the search is performed only to those property-values set as Constraints on the *antecedent* side and using the entire dataset as target for the *consequent* side.
 
 ### I see, but what does it mean the *Implication* search?
 We have a dedicated page for this: [[Implication]]!
