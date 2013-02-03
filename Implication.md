@@ -37,12 +37,13 @@ Think to a dataset like the following:
 </table>
 
 In the dataset above two languages has the combination
-```Subject Verb:Yes ==> Adjective Degree:No```
+```
+Subject Verb:Yes ==> Adjective Degree:No
+```
 The resulting languages are: English and French.
 
-## In general
-You may want to ask something like: 
-*Can I see all possible implications in the dataset (or a part of it)?*
+But, in general, you might want to ask something like:
+### Can I see all possible implications in the dataset (or a part of it)?
 
 Of course the *Implication* search can do this, and for the following dataset:
 <table>
