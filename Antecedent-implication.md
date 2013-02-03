@@ -210,5 +210,7 @@ As you noticed, the result is quite similar to the one above without Language co
 ## Assumptions
 If you don't select any Property / Language / Property-Value the action performed by the search engine is to search without any constraint.
 Each Constraint box is independent from the next one: selecting only *Property* constraints, the engine will perform the search through all values for those *Properties* in all available Languages in the dataset.
+### Note!
+*Antecedent Implication* search without any constraint will return the same result as the *Both Implication*
 ## Limits
 There are limits on the size of searchable entries: in case your search will overpass the number of allowed by the search engine - usually on very huge datasets/groups - you will be redirected again to the Search Page with a notification on top page asking to add some constraint to the search.
