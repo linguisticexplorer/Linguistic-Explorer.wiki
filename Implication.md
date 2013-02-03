@@ -38,7 +38,7 @@ Think to a dataset like the following:
 
 In the dataset above two languages has the combination
 ```
-Subject Verb:Yes ==> Adjective Degree:No
+Subject Verb:No ==> Adjective Degree:Yes
 ```
 The resulting languages are: English and French.
 
