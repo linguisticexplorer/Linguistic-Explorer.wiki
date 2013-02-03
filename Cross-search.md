@@ -1,6 +1,8 @@
 ## Which question does the *Cross* search answer to?
 
-Looking some properties, are there any combinations of values that happen more/less often?
+Looking at some properties, what combinations of values are found, and what combinations are not?
+
+How often are particular combinations of values found?
 
 The **Cross** search engine supports **up to 6 properties** for each search.
 
