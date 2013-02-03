@@ -4,11 +4,11 @@
 
 Which language that has some property-value - *antecedent side* - also has another property-value - *consequent side*?
 
-### Explanation:
+## Explanation:
 
 If you want to search for some relationship between the presence of a property-value with another property-value the Implication search may be the right search to do.
 
-### Example:
+## Example:
 Whichever language has Subject Verb (*Yes* value) word order also has no Adjective Degree (*No* value)?
 
 Think to a dataset like the following:
