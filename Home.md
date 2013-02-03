@@ -2,7 +2,7 @@
 In this wiki we're going to explain all the features included in the Terraling project.
 
 Search features:
-* [[Implication]]
+* [[Universal Implication]]
 * [[Both Implication]]
 * [[Antecedent Implication]]
 * [[Consequent Implication]]
