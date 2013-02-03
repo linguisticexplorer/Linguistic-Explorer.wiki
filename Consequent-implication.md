@@ -3,7 +3,7 @@
 The modifier Consequent means that the search is performed only to those property-values set as Constraints on the *consequent* side and using the entire dataset as target for the *antecedent* side.
 
 ### I see, but what does it mean the *Implication* search?
-We have a dedicated page for this: [[Implication]]!
+We have a dedicated page for this: [[Universal Implication]]!
 
 ## Explanation:
 
