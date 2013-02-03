@@ -28,6 +28,8 @@ And do again the search!
 
 ## Radial Tree
 There is an alternative - and more compact - version of the *Similarity Tree* result, that is the **Radial Tree* version.
+Select the **Radial Tree** radio button from the *Advanced* box and click **Search**
+[[http://s17.postimage.org/f4sy5wrdr/Screen_Shot_2013_02_03_at_3_42_24_PM.png]]
 
 For the search above the **Radial Tree** version of the result is the following:
 [[http://s17.postimage.org/npm9x31jz/Screen_Shot_2013_02_03_at_3_43_19_PM.png]]
