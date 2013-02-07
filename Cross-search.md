@@ -1,6 +1,7 @@
 ## Which question does the *Cross* search answer to?
 
 Looking at some properties, what combinations of values are found, and what combinations are not?
+
 How often are particular combinations of values found?
 
 The **Cross** function allows a comparison among a pair of properties on all or a subset of languages.
