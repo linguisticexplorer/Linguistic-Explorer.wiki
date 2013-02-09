@@ -2,7 +2,7 @@
 In this wiki we're going to explain all the features included in the Terraling project.
 
 ## Linguistic Explorer:
-* [[How it is organized?]]
+* [[How is it organized?]]
 * [[How does it work?]]
 
 ## Search features:
