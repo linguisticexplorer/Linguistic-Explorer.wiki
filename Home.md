@@ -9,6 +9,7 @@ In this wiki we're going to explain all the features included in the Terraling p
 ## Search features:
 * [[Regular Search]]
   * [[Any & All]]
+  * [[Keywords]]
 * [[Compare Search]]
 * [[Cross Search]]
 * [[Universal Implication]]
