@@ -1,6 +1,8 @@
 # Terraling Wiki
 In this wiki we're going to explain all the features included in the Terraling project.
 
+* [[How To Contribute]]
+
 ## Linguistic Explorer:
 * [[How is it organized?]] - ...or where I can load/see my data?
 * [[How does it work?]]
