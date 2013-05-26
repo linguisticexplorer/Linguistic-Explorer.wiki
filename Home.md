@@ -6,7 +6,7 @@ In this wiki we're going to explain all the features included in the Terraling p
 ## Linguistic Explorer:
 * [[How is it organized?]] - ...or where I can load/see my data?
 * [[How does it work?]]
-* [[Detailed flow of a query]]
+* [[Detailed flow of a query]] - ... or how data is processed in the search?
 
 ## Search features:
 * [[Regular Search]]
