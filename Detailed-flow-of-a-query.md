@@ -1,10 +1,17 @@
-Linguistic Explorer Search Algorithm (proposed)
-===============================================
-
 Detailed Flow of a Query:
 
-Check for invalid combinations, e.g. all on some selector box and
-Example clicked. That is invalid.
+A. Keyword Search on LingsProperty
+B. Find Selected Lings, Properties, LingsProperty (ANY)
+C. Filters
+  C1. LingsProperty by Ling Depth
+  C2. LingsProperty by Ling Parent ID
+D. Showing Criteria
+  D1. Keyword Search on Example
+  D2. Group By (ALL)
+E. Link LingsPropVal with Lings and Props
+F. Advanced Features
+
+Check for invalid combinations, e.g. all on some selector box and Example clicked. That is invalid.
 
 ## A. Keyword Search on LingsProperty
 Fold any keyword searches on lingpropval into their appropriate selector box, e.g. a keyword search on word initial "G" for ling name will be a selection on Greek and German among others (if lings are languages).  
