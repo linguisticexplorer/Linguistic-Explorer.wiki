@@ -1,15 +1,15 @@
 Detailed Flow of a Query:
 
-A. Keyword Search on LingsProperty
-B. Find Selected Lings, Properties, LingsProperty (ANY)
-C. Filters
-  C1. LingsProperty by Ling Depth
-  C2. LingsProperty by Ling Parent ID
-D. Showing Criteria
-  D1. Keyword Search on Example
-  D2. Group By (ALL)
-E. Link LingsPropVal with Lings and Props
-F. Advanced Features
+A. Keyword Search on LingsProperty  
+B. Find Selected Lings, Properties, LingsProperty (ANY)  
+C. Filters  
+  C1. LingsProperty by Ling Depth  
+  C2. LingsProperty by Ling Parent ID  
+D. Showing Criteria  
+  D1. Keyword Search on Example  
+  D2. Group By (ALL)  
+E. Link LingsPropVal with Lings and Props  
+F. Advanced Features  
 
 Check for invalid combinations, e.g. all on some selector box and Example clicked. That is invalid.
 
