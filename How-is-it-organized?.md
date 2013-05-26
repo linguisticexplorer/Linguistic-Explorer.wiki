@@ -26,8 +26,8 @@ In the same page the user will find also an interactive explorer of Languages/Pr
 
 Statistics are also available for specific Languages/Properties: go to the respective Languages or Properties page to find them.
 
-* Languages page  
+#### Languages page  
 [[http://s4.postimage.org/byg6bcm4t/Screen_Shot_2013_02_09_at_8_31_11_PM.png]]
 
-* Properties page  
+#### Properties page  
 [[http://s4.postimage.org/wwmc9flzh/Screen_Shot_2013_02_09_at_8_31_23_PM.png]]
