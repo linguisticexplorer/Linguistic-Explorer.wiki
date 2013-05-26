@@ -18,9 +18,13 @@ Check for invalid combinations, e.g. all on some selector box and Example clicke
 Fold any keyword searches on lingpropval into their appropriate selector box, e.g. a keyword search on word initial "G" for ling name will be a selection on Greek and German among others (if lings are languages).  
 This will be intersected with any other selections in that selector box to give a net set of selections.
 
+***
+
 <a id="second"></a>
 ## Find Selected Lings, Properties, LingsProperty (ANY)
 Perform disjunctions ("any") from selection boxes. (If there are conjunctions ("all") treat these as disjunctions ("any") for the purposes of this step. This saves work for later.)
+
+***
 
 <a id="third"></a>
 ## Filters
@@ -32,6 +36,8 @@ First intersect rows having lingids at the same depth. This gives a set of LingP
 ### LingsProperty by Ling Parent ID
 Tie together the rows at different depths based on Ling.parentid. This can give a join result having more than three columns.  
 In the result, a row concerning a sentence survives only if the speaker of that sentence survives the demographic query and a row concerning a speaker survives only if a sentence survives the linguistic query.
+
+***
 
 <a id="fourth"></a>
 ## Showing Criteria
@@ -46,9 +52,13 @@ So, for each such distinct value combination *c*, we have a vector *v* of *F* va
 We check whether the selected *F* values in the selector box is a subset of *v*.  
 If so, then *c* passes into the solution. Otherwise, it doesn't.
 
+***
+
 <a id="fifth"></a>
 ## Link LingsPropVal with Lings and Props
 Link up with attributes table based on lingid and possibly exampleid as appropriate. Order by language-property.
+
+***
 
 <a id="sixth"></a>
 ## Advanced Features
