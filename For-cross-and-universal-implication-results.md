@@ -1,6 +1,6 @@
 # Mapping Cross and Universal Implication Results
 Results from Cross and Universal Implication search are shown on the map in *Pin groups* as you can see:
-[[http://s9.postimage.org/by5r8akr3/Screen_Shot_2013_02_03_at_4_15_49_PM.png]]
+[[http://s22.postimg.org/xb25ctyu9/Screen_Shot_2013_02_03_at_4_12_23_PM.png]]
 
 Each group is a result entry of the table.
 ## Note
